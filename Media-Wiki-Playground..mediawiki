@@ -12,7 +12,9 @@ under the line.
 *** But jumping levels creates empty space.
 Any other start ends the list.
 
-<code>~function() {console.log(42)};</code>
+<code language="javascript">~function() {console.log(42)};</code>
+
+<code lang="javascript">~function() {console.log(42)};</code>
 
 <nowiki>* start each line</nowiki>
 
